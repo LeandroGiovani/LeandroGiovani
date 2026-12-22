@@ -1,6 +1,6 @@
 <div align="center">
   <a href="https://leandro-giovani.vercel.app/">
-    <img src="./assets/profile-banner.svg" width="100%" alt="Leandro Giovani — Full Stack Developer | Backend, APIs e automação" />
+    <img src="./assets/profile-banner.svg" width="100%" alt="Leandro Giovani — Full Stack Developer | Design, frontend, backend e automação" />
   </a>
   <br><br>
   <a href="https://leandro-giovani.vercel.app/"><img alt="Portfólio" src="https://img.shields.io/badge/PORTF%C3%93LIO-4ADE80?style=for-the-badge&amp;logo=vercel&amp;logoColor=0D1117" /></a>
@@ -10,7 +10,7 @@
 
 ## Sobre mim
 
-Sou desenvolvedor Full Stack com foco em **backend, APIs e automação de processos**. Gosto de construir soluções completas, conectando arquitetura de sistemas, integrações e experiências web e mobile.
+Sou **desenvolvedor Full Stack** e atuo em todas as etapas do desenvolvimento de soluções web, desde a concepção da identidade visual e prototipação de interfaces até a implementação do frontend, da arquitetura backend e das regras de negócio. Também desenvolvo APIs, integrações e automações de processos, transformando ideias em aplicações completas, funcionais e intuitivas.
 
 - **Formação:** Técnico em Desenvolvimento de Sistemas pelo SENAI.
 - **Graduação:** Sistemas de Informação na UNIFEB.
@@ -18,53 +18,38 @@ Sou desenvolvedor Full Stack com foco em **backend, APIs e automação de proces
 
 ## Tech stack
 
-<table width="100%">
-  <tr>
-    <td width="50%" valign="top">
-      <strong>Backend &amp; APIs</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=nodejs,ts,js,python,php,express,flask&amp;theme=dark&amp;perline=7" alt="Node.js, TypeScript, JavaScript, Python, PHP, Express, Flask" width="100%"/><br>
-      <sub>Node.js · TypeScript · JavaScript · Python · PHP · Express · Flask · Fastify</sub>
-    </td>
-    <td width="50%" valign="top">
-      <strong>Frontend &amp; Mobile</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=react,html,css,js,ts&amp;theme=dark&amp;perline=7" alt="React, HTML, CSS, JavaScript, TypeScript" width="71%"/><br>
-      <sub>React · React Native · HTML · CSS · JavaScript · TypeScript</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>Banco de dados</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&amp;theme=dark" alt="PostgreSQL, MySQL e MongoDB" width="43%"/><br>
-      <sub>PostgreSQL · MySQL · MongoDB · SQL Server</sub>
-    </td>
-    <td valign="top">
-      <strong>Cloud &amp; Deploy</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=aws,gcp,vercel,netlify&amp;theme=dark" alt="AWS, Google Cloud, Vercel e Netlify" width="57%"/><br>
-      <sub>AWS · Google Cloud · Vercel · Netlify · Render</sub>
-    </td>
-  </tr>
-  <tr>
-    <td valign="top">
-      <strong>Ferramentas</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=git,github,postman,vscode,visualstudio,figma&amp;theme=dark" alt="Git, GitHub, Postman, VS Code, Visual Studio e Figma" width="86%"/><br>
-      <sub>Git · GitHub · Postman · VS Code · Visual Studio · Figma</sub>
-    </td>
-    <td valign="top">
-      <strong>Em estudo</strong><br><br>
-      <img src="https://skillicons.dev/icons?i=java,spring&amp;theme=dark" alt="Java e Spring Boot" width="29%"/><br>
-      <sub>Java · Spring Boot</sub>
-    </td>
-  </tr>
-</table>
+**Frontend & Mobile**
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,reactnative,javascript,typescript,html,css,tailwindcss,bootstrap&amp;theme=dark&amp;perline=10" alt="React, Next.js, React Native, JavaScript, TypeScript, HTML, CSS, Tailwind CSS e Bootstrap" />
+
+**Backend & APIs**
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,fastify,expressjs,python,php,flask&amp;theme=dark&amp;perline=10" alt="Node.js, Fastify, Express.js, Python, PHP e Flask" />
+
+**Banco de dados**
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,mongodb,sqlserver&amp;theme=dark&amp;perline=10" alt="PostgreSQL, MySQL, MongoDB e SQL Server" />
+
+**Cloud & Deploy**
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=aws,gcp,vercel,netlify,render&amp;theme=dark&amp;perline=10" alt="AWS, Google Cloud, Vercel, Netlify e Render" />
+
+**Design & Ferramentas**
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=figma,git,github,postman,vscode,visualstudio&amp;theme=dark&amp;perline=10" alt="Figma, Git, GitHub, Postman, VS Code e Visual Studio" />
+
+**Em estudo**
+
+<img src="https://go-skill-icons.vercel.app/api/icons?i=java,spring&amp;theme=dark&amp;perline=10" alt="Java e Spring Boot" />
 
 ## GitHub em números
 
-<div align="center">
-  <img width="49%" align="center" alt="Estatísticas públicas do GitHub" src="https://github-readme-stats.vercel.app/api?username=LeandroGiovani&amp;show_icons=true&amp;hide_rank=true&amp;card_width=420&amp;custom_title=GitHub%20Stats&amp;bg_color=101419&amp;title_color=75E4A0&amp;text_color=C9D1D9&amp;icon_color=4ADE80&amp;border_color=30363D&amp;border_radius=10&amp;cache_seconds=21600&amp;disable_animations=true" />
-  <img width="49%" align="center" alt="Distribuição de linguagens nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeandroGiovani&amp;layout=compact&amp;langs_count=8&amp;card_width=420&amp;custom_title=Top%20Languages&amp;bg_color=101419&amp;title_color=75E4A0&amp;text_color=C9D1D9&amp;border_color=30363D&amp;border_radius=10&amp;cache_seconds=21600&amp;disable_animations=true" />
-  <br>
-  <img width="100%" alt="Histórico e sequência de contribuições" src="https://streak-stats.demolab.com/?user=LeandroGiovani&amp;theme=dark&amp;background=101419&amp;border=30363D&amp;stroke=30363D&amp;ring=4ADE80&amp;fire=4ADE80&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=75E4A0&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;border_radius=10&amp;card_width=840&amp;card_height=190" />
-</div>
+<p align="center">
+  <img width="49%" align="top" alt="Estatísticas públicas do GitHub" src="https://github-readme-stats.vercel.app/api?username=LeandroGiovani&amp;show_icons=true&amp;hide_rank=true&amp;card_width=420&amp;line_height=24&amp;custom_title=GitHub%20Stats&amp;bg_color=101419&amp;title_color=75E4A0&amp;text_color=C9D1D9&amp;icon_color=4ADE80&amp;border_color=30363D&amp;border_radius=10&amp;cache_seconds=21600&amp;disable_animations=true" /><img width="2%" align="top" src="./assets/card-gap.svg" alt="" /><img width="49%" align="top" alt="Distribuição de linguagens nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeandroGiovani&amp;layout=compact&amp;langs_count=8&amp;card_width=422&amp;custom_title=Top%20Languages&amp;bg_color=101419&amp;title_color=75E4A0&amp;text_color=C9D1D9&amp;border_color=30363D&amp;border_radius=10&amp;cache_seconds=21600&amp;disable_animations=true" />
+</p>
+<p align="center">
+  <img width="100%" alt="Histórico e sequência de contribuições" src="https://streak-stats.demolab.com/?user=LeandroGiovani&amp;theme=dark&amp;background=101419&amp;border=30363D&amp;stroke=30363D&amp;ring=4ADE80&amp;fire=4ADE80&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=75E4A0&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;border_radius=10&amp;card_width=857&amp;card_height=190&amp;disable_animations=true" />
+</p>
 
 <sub>As métricas de linguagens e atividade são geradas por serviços externos com base nos dados acessíveis do GitHub.</sub>
 
@@ -72,4 +57,4 @@ Sou desenvolvedor Full Stack com foco em **backend, APIs e automação de proces
 
 [Portfólio](https://leandro-giovani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/leandro-maciel-giovani-2874501b3/) · [Instagram](https://www.instagram.com/leandro__giovani/) · [E-mail](mailto:leandrogiovani@outlook.com)
 
-<!-- Cards: github-readme-stats, github-readme-streak-stats e skill-icons. -->
+<!-- Cards: github-readme-stats, github-readme-streak-stats e go-skill-icons. -->
