@@ -60,12 +60,10 @@ Sou desenvolvedor Full Stack com foco em **backend, APIs e automação de proces
 ## GitHub em números
 
 <div align="center">
-  <img width="49%" alt="Estatísticas públicas do GitHub" src="https://github-readme-stats.vercel.app/api?username=LeandroGiovani&amp;show_icons=true&amp;hide_rank=true&amp;card_width=420&amp;custom_title=GitHub%20Stats&amp;bg_color=101419&amp;title_color=75E4A0&amp;text_color=C9D1D9&amp;icon_color=4ADE80&amp;border_color=30363D&amp;border_radius=10&amp;cache_seconds=21600&amp;disable_animations=true" />
-  <img width="49%" alt="Distribuição de linguagens nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeandroGiovani&amp;layout=normal&amp;langs_count=5&amp;card_width=420&amp;custom_title=Top%20Languages&amp;bg_color=101419&amp;title_color=75E4A0&amp;text_color=C9D1D9&amp;border_color=30363D&amp;border_radius=10&amp;cache_seconds=21600&amp;disable_animations=true" />
+  <img width="49%" align="center" alt="Estatísticas públicas do GitHub" src="https://github-readme-stats.vercel.app/api?username=LeandroGiovani&amp;show_icons=true&amp;include_all_commits=true&amp;hide_rank=true&amp;card_width=420&amp;custom_title=GitHub%20Stats&amp;bg_color=101419&amp;title_color=75E4A0&amp;text_color=C9D1D9&amp;icon_color=4ADE80&amp;border_color=30363D&amp;border_radius=10&amp;cache_seconds=21600&amp;disable_animations=true" />
+  <img width="49%" align="center" alt="Distribuição de linguagens nos repositórios públicos" src="https://github-readme-stats.vercel.app/api/top-langs/?username=LeandroGiovani&amp;layout=compact&amp;langs_count=8&amp;card_width=420&amp;custom_title=Top%20Languages&amp;bg_color=101419&amp;title_color=75E4A0&amp;text_color=C9D1D9&amp;border_color=30363D&amp;border_radius=10&amp;cache_seconds=21600&amp;disable_animations=true" />
   <br>
   <img width="100%" alt="Histórico e sequência de contribuições" src="https://streak-stats.demolab.com/?user=LeandroGiovani&amp;theme=dark&amp;background=101419&amp;border=30363D&amp;stroke=30363D&amp;ring=4ADE80&amp;fire=4ADE80&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=75E4A0&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;border_radius=10&amp;card_width=840&amp;card_height=190" />
-  <br>
-  <img width="100%" alt="Gráfico de atividade no GitHub dos últimos 31 dias" src="https://github-readme-activity-graph.vercel.app/graph?username=LeandroGiovani&amp;bg_color=101419&amp;color=C9D1D9&amp;line=4ADE80&amp;point=75E4A0&amp;area=true&amp;area_color=238636&amp;radius=10&amp;custom_title=Contribution%20Activity&amp;hide_border=false" />
 </div>
 
 <sub>As métricas de linguagens e atividade são geradas por serviços externos com base nos dados acessíveis do GitHub.</sub>
@@ -74,4 +72,4 @@ Sou desenvolvedor Full Stack com foco em **backend, APIs e automação de proces
 
 [Portfólio](https://leandro-giovani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/leandro-maciel-giovani-2874501b3/) · [Instagram](https://www.instagram.com/leandro__giovani/) · [E-mail](mailto:leandrogiovani@outlook.com)
 
-<!-- Cards: github-readme-stats, github-readme-streak-stats, github-readme-activity-graph e skill-icons. -->
+<!-- Cards: github-readme-stats, github-readme-streak-stats e skill-icons. -->
