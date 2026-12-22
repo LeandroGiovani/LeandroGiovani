@@ -18,29 +18,35 @@ Sou **desenvolvedor Full Stack** e atuo em todas as etapas do desenvolvimento de
 
 ## Tech stack
 
-**Frontend & Mobile**
+<p>
+  <strong>Frontend &amp; Mobile</strong><br>
+  <img height="48" align="center" src="https://skillicons.dev/icons?i=react,nextjs&amp;theme=dark&amp;perline=10" alt="React e Next.js" /> <img height="48" width="48" align="center" src="./assets/skills/reactnative.svg" alt="React Native" /> <img height="48" align="center" src="https://skillicons.dev/icons?i=js,ts,html,css,tailwind,bootstrap&amp;theme=dark&amp;perline=10" alt="JavaScript, TypeScript, HTML, CSS, Tailwind CSS e Bootstrap" />
+</p>
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=react,nextjs,reactnative,javascript,typescript,html,css,tailwindcss,bootstrap&amp;theme=dark&amp;perline=10" alt="React, Next.js, React Native, JavaScript, TypeScript, HTML, CSS, Tailwind CSS e Bootstrap" />
+<p>
+  <strong>Backend &amp; APIs</strong><br>
+  <img height="48" align="center" src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark&amp;perline=10" alt="Node.js" /> <img height="48" width="48" align="center" src="./assets/skills/fastify.svg" alt="Fastify" /> <img height="48" align="center" src="https://skillicons.dev/icons?i=express,python,php,flask&amp;theme=dark&amp;perline=10" alt="Express.js, Python, PHP e Flask" />
+</p>
 
-**Backend & APIs**
+<p>
+  <strong>Banco de dados</strong><br>
+  <img height="48" align="center" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&amp;theme=dark&amp;perline=10" alt="PostgreSQL, MySQL e MongoDB" /> <img height="48" width="48" align="center" src="./assets/skills/sqlserver.svg" alt="SQL Server" />
+</p>
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=nodejs,fastify,expressjs,python,php,flask&amp;theme=dark&amp;perline=10" alt="Node.js, Fastify, Express.js, Python, PHP e Flask" />
+<p>
+  <strong>Cloud &amp; Deploy</strong><br>
+  <img height="48" align="center" src="https://skillicons.dev/icons?i=aws,gcp,vercel,netlify&amp;theme=dark&amp;perline=10" alt="AWS, Google Cloud, Vercel e Netlify" /> <img height="48" width="48" align="center" src="./assets/skills/render.svg" alt="Render" />
+</p>
 
-**Banco de dados**
+<p>
+  <strong>Design &amp; Ferramentas</strong><br>
+  <img height="48" align="center" src="https://skillicons.dev/icons?i=figma,git,github,postman,vscode,visualstudio&amp;theme=dark&amp;perline=10" alt="Figma, Git, GitHub, Postman, VS Code e Visual Studio" />
+</p>
 
-<img src="https://go-skill-icons.vercel.app/api/icons?i=postgresql,mysql,mongodb,sqlserver&amp;theme=dark&amp;perline=10" alt="PostgreSQL, MySQL, MongoDB e SQL Server" />
-
-**Cloud & Deploy**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=aws,gcp,vercel,netlify,render&amp;theme=dark&amp;perline=10" alt="AWS, Google Cloud, Vercel, Netlify e Render" />
-
-**Design & Ferramentas**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=figma,git,github,postman,vscode,visualstudio&amp;theme=dark&amp;perline=10" alt="Figma, Git, GitHub, Postman, VS Code e Visual Studio" />
-
-**Em estudo**
-
-<img src="https://go-skill-icons.vercel.app/api/icons?i=java,spring&amp;theme=dark&amp;perline=10" alt="Java e Spring Boot" />
+<p>
+  <strong>Em estudo</strong><br>
+  <img height="48" align="center" src="https://skillicons.dev/icons?i=java,spring&amp;theme=dark&amp;perline=10" alt="Java e Spring Boot" />
+</p>
 
 ## GitHub em números
 
@@ -57,4 +63,4 @@ Sou **desenvolvedor Full Stack** e atuo em todas as etapas do desenvolvimento de
 
 [Portfólio](https://leandro-giovani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/leandro-maciel-giovani-2874501b3/) · [Instagram](https://www.instagram.com/leandro__giovani/) · [E-mail](mailto:leandrogiovani@outlook.com)
 
-<!-- Cards: github-readme-stats, github-readme-streak-stats e go-skill-icons. -->
+<!-- Cards: github-readme-stats, github-readme-streak-stats e Skill Icons. Ícones adicionais de https://github.com/LelouchFR/skill-icons (licença em assets/skills/LICENSE). -->
