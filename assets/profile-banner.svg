@@ -32,7 +32,7 @@
   <rect x="55" y="45" width="36" height="3" rx="1.5" fill="url(#accent)"/>
   <text x="55" y="80" fill="#75E4A0" font-size="17" font-family="monospace" letter-spacing="2">FULL STACK DEVELOPER</text>
   <text x="52" y="139" fill="#F2F5F4" font-family="Arial, Helvetica, sans-serif" font-size="55" font-weight="700" letter-spacing="-1.8">Leandro Giovani</text>
-  <text x="55" y="176" fill="#B0BDB7" font-size="19" font-family="Arial, Helvetica, sans-serif">Backend  /  APIs  /  Automation</text>
+  <text x="55" y="176" fill="#B0BDB7" font-size="19" font-family="Arial, Helvetica, sans-serif">Design  /  Frontend  /  Backend  /  Automation</text>
   <path d="M55 205H585" stroke="#34413E"/>
   <text x="55" y="226" fill="#84968D" font-size="13" font-family="monospace">leandro-giovani.vercel.app</text>
 </g>
