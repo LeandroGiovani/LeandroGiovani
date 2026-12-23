@@ -17,32 +17,32 @@ Sou desenvolvedor Full Stack e atuo em todas as etapas do desenvolvimento de sol
 
 ## Tech stack
 
-<p align="center">
+<p>
   <strong>Frontend &amp; Mobile</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=react,nextjs&amp;theme=dark&amp;perline=10" alt="React e Next.js" /> <img height="48" width="48" align="center" src="./assets/skills/reactnative.svg" alt="React Native" /> <img height="48" align="center" src="https://skillicons.dev/icons?i=js,ts,html,css,tailwind,bootstrap&amp;theme=dark&amp;perline=10" alt="JavaScript, TypeScript, HTML, CSS, Tailwind CSS e Bootstrap" />
 </p>
 
-<p align="center">
+<p>
   <strong>Backend &amp; APIs</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark&amp;perline=10" alt="Node.js" /> <img height="48" width="48" align="center" src="./assets/skills/fastify.svg" alt="Fastify" /> <img height="48" align="center" src="https://skillicons.dev/icons?i=express,python,php,flask&amp;theme=dark&amp;perline=10" alt="Express.js, Python, PHP e Flask" />
 </p>
 
-<p align="center">
+<p>
   <strong>Banco de dados</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&amp;theme=dark&amp;perline=10" alt="PostgreSQL, MySQL e MongoDB" /> <img height="48" width="48" align="center" src="./assets/skills/sqlserver.svg" alt="SQL Server" />
 </p>
 
-<p align="center">
+<p>
   <strong>Cloud &amp; Deploy</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=aws,gcp,vercel,netlify&amp;theme=dark&amp;perline=10" alt="AWS, Google Cloud, Vercel e Netlify" /> <img height="48" width="48" align="center" src="./assets/skills/render.svg" alt="Render" />
 </p>
 
-<p align="center">
+<p>
   <strong>Design &amp; Ferramentas</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=figma,git,github,postman,vscode,visualstudio&amp;theme=dark&amp;perline=10" alt="Figma, Git, GitHub, Postman, VS Code e Visual Studio" />
 </p>
 
-<p align="center">
+<p>
   <strong>Em estudo</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=java,spring&amp;theme=dark&amp;perline=10" alt="Java e Spring Boot" />
 </p>
