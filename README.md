@@ -55,11 +55,3 @@ Sou desenvolvedor Full Stack e atuo em todas as etapas do desenvolvimento de sol
 <p align="center">
   <img width="100%" alt="Histórico e sequência de contribuições" src="https://streak-stats.demolab.com/?user=LeandroGiovani&amp;theme=dark&amp;background=101419&amp;border=30363D&amp;stroke=30363D&amp;ring=4ADE80&amp;fire=4ADE80&amp;currStreakNum=F0F6FC&amp;sideNums=F0F6FC&amp;currStreakLabel=75E4A0&amp;sideLabels=C9D1D9&amp;dates=8B949E&amp;border_radius=10&amp;card_width=857&amp;card_height=190&amp;disable_animations=true" />
 </p>
-
-<sub>As métricas de linguagens e atividade são geradas por serviços externos com base nos dados acessíveis do GitHub.</sub>
-
-## Vamos nos conectar
-
-[Portfólio](https://leandro-giovani.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/leandro-maciel-giovani-2874501b3/) · [Instagram](https://www.instagram.com/leandro__giovani/) · [E-mail](mailto:leandrogiovani@outlook.com)
-
-<!-- Cards: github-readme-stats, github-readme-streak-stats e Skill Icons. Ícones adicionais de https://github.com/LelouchFR/skill-icons (licença em assets/skills/LICENSE). -->
