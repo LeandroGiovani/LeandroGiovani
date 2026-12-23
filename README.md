@@ -3,47 +3,46 @@
     <img src="./assets/profile-banner.svg" width="100%" alt="Leandro Giovani — Full Stack Developer | Design, frontend, backend e automação" />
   </a>
   <br><br>
-  <a href="https://leandro-giovani.vercel.app/"><img alt="Portfólio" src="https://img.shields.io/badge/PORTF%C3%93LIO-4ADE80?style=for-the-badge&amp;logo=vercel&amp;logoColor=0D1117" /></a>
+  <a href="https://leandro-giovani.vercel.app/"><img alt="Portfólio" src="https://img.shields.io/badge/PORTF%C3%93LIO-4ADE80?style=for-the-badge&amp;logo=vercel&amp;logoColor=FFFFFF" /></a>
   <a href="https://www.linkedin.com/in/leandro-maciel-giovani-2874501b3/"><img alt="LinkedIn" src="https://img.shields.io/badge/LINKEDIN-161B22?style=for-the-badge&amp;logo=linkedin&amp;logoColor=F0F6FC" /></a>
   <a href="mailto:leandrogiovani@outlook.com"><img alt="E-mail" src="https://img.shields.io/badge/E--MAIL-161B22?style=for-the-badge&amp;logo=maildotru&amp;logoColor=F0F6FC" /></a>
 </div>
 
 ## Sobre mim
 
-Sou **desenvolvedor Full Stack** e atuo em todas as etapas do desenvolvimento de soluções web, desde a concepção da identidade visual e prototipação de interfaces até a implementação do frontend, da arquitetura backend e das regras de negócio. Também desenvolvo APIs, integrações e automações de processos, transformando ideias em aplicações completas, funcionais e intuitivas.
+Sou desenvolvedor Full Stack e atuo em todas as etapas do desenvolvimento de soluções web e mobile, desde a concepção da identidade visual e prototipação de interfaces até a implementação do frontend, da arquitetura backend e das regras de negócio. Também desenvolvo APIs, integrações e automações de processos, transformando ideias em aplicações completas, funcionais e intuitivas.
 
 - **Formação:** Técnico em Desenvolvimento de Sistemas pelo SENAI.
-- **Graduação:** Sistemas de Informação na UNIFEB.
-- **Interesses:** arquitetura de software, microsserviços, inteligência artificial e cloud computing.
+- **Graduação:** Graduando em Sistemas de Informação (5/8) pela UNIFEB.
 
 ## Tech stack
 
-<p>
+<p align="center">
   <strong>Frontend &amp; Mobile</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=react,nextjs&amp;theme=dark&amp;perline=10" alt="React e Next.js" /> <img height="48" width="48" align="center" src="./assets/skills/reactnative.svg" alt="React Native" /> <img height="48" align="center" src="https://skillicons.dev/icons?i=js,ts,html,css,tailwind,bootstrap&amp;theme=dark&amp;perline=10" alt="JavaScript, TypeScript, HTML, CSS, Tailwind CSS e Bootstrap" />
 </p>
 
-<p>
+<p align="center">
   <strong>Backend &amp; APIs</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=nodejs&amp;theme=dark&amp;perline=10" alt="Node.js" /> <img height="48" width="48" align="center" src="./assets/skills/fastify.svg" alt="Fastify" /> <img height="48" align="center" src="https://skillicons.dev/icons?i=express,python,php,flask&amp;theme=dark&amp;perline=10" alt="Express.js, Python, PHP e Flask" />
 </p>
 
-<p>
+<p align="center">
   <strong>Banco de dados</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=postgres,mysql,mongodb&amp;theme=dark&amp;perline=10" alt="PostgreSQL, MySQL e MongoDB" /> <img height="48" width="48" align="center" src="./assets/skills/sqlserver.svg" alt="SQL Server" />
 </p>
 
-<p>
+<p align="center">
   <strong>Cloud &amp; Deploy</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=aws,gcp,vercel,netlify&amp;theme=dark&amp;perline=10" alt="AWS, Google Cloud, Vercel e Netlify" /> <img height="48" width="48" align="center" src="./assets/skills/render.svg" alt="Render" />
 </p>
 
-<p>
+<p align="center">
   <strong>Design &amp; Ferramentas</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=figma,git,github,postman,vscode,visualstudio&amp;theme=dark&amp;perline=10" alt="Figma, Git, GitHub, Postman, VS Code e Visual Studio" />
 </p>
 
-<p>
+<p align="center">
   <strong>Em estudo</strong><br>
   <img height="48" align="center" src="https://skillicons.dev/icons?i=java,spring&amp;theme=dark&amp;perline=10" alt="Java e Spring Boot" />
 </p>
