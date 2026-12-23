@@ -12,8 +12,10 @@
 
 Sou desenvolvedor Full Stack e atuo em todas as etapas do desenvolvimento de soluções web e mobile, desde a concepção da identidade visual e prototipação de interfaces até a implementação do frontend, da arquitetura backend e das regras de negócio. Também desenvolvo APIs, integrações e automações de processos, transformando ideias em aplicações completas, funcionais e intuitivas.
 
-- **Formação:** Técnico em Desenvolvimento de Sistemas pelo SENAI.
-- **Graduação:** Graduando em Sistemas de Informação (5/8) pela UNIFEB.
+
+🎓**Formação:** Técnico em Desenvolvimento de Sistemas pelo SENAI.
+<br>
+🎓**Graduação:** Graduando em Sistemas de Informação (5/8) pela UNIFEB.
 
 ## Tech stack
 
